@@ -1,5 +1,7 @@
 # Plinda MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-plindacom-plinda-mcp-265d771a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-plindacom-plinda-mcp-265d771a)
+
 Check if ChatGPT, Claude, Perplexity, or Gemini recommend your brand, compare visibility against competitors, and see which sources AI cites. Plinda is a remote MCP server, so there is nothing to install or host. A free Plinda account is enough to start.
 
 ## Links

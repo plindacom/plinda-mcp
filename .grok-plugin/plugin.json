@@ -1,0 +1,13 @@
+{
+  "name": "plinda",
+  "version": "1.0.0",
+  "description": "Check if ChatGPT, Claude, Perplexity, or Gemini recommend your brand, compare visibility against competitors, and see which sources AI cites. Connects to Plinda's remote MCP server.",
+  "author": {
+    "name": "Plinda",
+    "url": "https://plinda.com"
+  },
+  "homepage": "https://plinda.com/en/mcp/",
+  "repository": "https://github.com/manuarraya/plinda-mcp",
+  "license": "MIT",
+  "keywords": ["plinda", "mcp", "ai-visibility", "geo", "seo", "ai-search", "brand-monitoring"]
+}

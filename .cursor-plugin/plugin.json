@@ -8,11 +8,25 @@
     "email": "hello@plinda.com"
   },
   "homepage": "https://plinda.com/en/mcp/",
-  "repository": "https://github.com/manuarraya/plinda-mcp",
+  "repository": "https://github.com/plindacom/plinda-mcp",
   "license": "MIT",
-  "keywords": ["plinda", "mcp", "ai-visibility", "geo", "seo", "ai-search", "brand-monitoring"],
+  "keywords": [
+    "plinda",
+    "mcp",
+    "ai-visibility",
+    "geo",
+    "seo",
+    "ai-search",
+    "brand-monitoring"
+  ],
   "category": "integrations",
-  "tags": ["plinda", "ai-visibility", "geo", "seo", "mcp"],
+  "tags": [
+    "plinda",
+    "ai-visibility",
+    "geo",
+    "seo",
+    "mcp"
+  ],
   "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }

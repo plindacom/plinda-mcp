@@ -1,12 +1,12 @@
 {
   "name": "plinda",
   "version": "1.0.0",
-  "description": "Check if ChatGPT, Claude, Perplexity, or Gemini recommend your brand, compare visibility against competitors, and see which sources AI cites. Connects to Plinda's remote MCP server.",
+  "description": "Check if ChatGPT, Claude, Perplexity, or Gemini recommend your brand, compare visibility against competitors, and see which sources AI cites. Some tools send your request to GPT-6 Luna, a model by OpenAI run through OpenRouter, which writes the text.",
   "author": {
     "name": "Plinda",
     "url": "https://plinda.com"
   },
-  "homepage": "https://plinda.com/en/mcp/",
+  "homepage": "https://plinda.com",
   "repository": "https://github.com/plindacom/plinda-mcp",
   "license": "MIT",
   "keywords": [

@@ -5,7 +5,7 @@ description: "Find the questions and topics a brand should track or write about 
 
 # Keyword and question research
 
-This skill uses the Plinda remote MCP server at https://app.plinda.com/mcp. The tools below need the person to sign in to Plinda and have a tracked brand.
+This skill uses the Plinda connector. The tools below need the person to sign in to Plinda and have a tracked brand.
 
 ## When to use
 
@@ -29,7 +29,7 @@ This skill uses the Plinda remote MCP server at https://app.plinda.com/mcp. The 
 
 - `add_prompt` runs directly only if the person allowed this agent to make changes. Otherwise it creates an approval request.
 - `find_new_content_opportunities` needs approval from a person.
-- When a tool returns an `approval_url`, give it to the person. Requests expire after 24 hours, and an agent cannot approve for them.
+- When a tool returns an `approval_url`, give it to the person. Requests expire after 24 hours. An agent can approve for the person only if an admin turned that on for the brand, and only for changes inside Plinda.
 - Do not say a question was added or a search was run while its request is pending.
 
 ## Report

@@ -2,7 +2,7 @@
   "mcpServers": {
     "plinda": {
       "type": "http",
-      "url": "https://app.plinda.com/mcp"
+      "url": "https://app.plinda.com/mcp/claude"
     }
   }
 }

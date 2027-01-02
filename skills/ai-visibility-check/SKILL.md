@@ -5,7 +5,7 @@ description: "Check whether AI assistants recommend a business or brand, who the
 
 # AI visibility check
 
-This skill uses the Plinda remote MCP server at https://app.plinda.com/mcp. The tools below need the person to sign in to Plinda.
+This skill uses the Plinda connector. The tools below need the person to sign in to Plinda.
 
 ## When to use
 
@@ -35,7 +35,7 @@ The limit is one new check a month per person and one per website. Asking again 
 
 ## Approvals
 
-The tools in this skill do not change a live website. If any Plinda tool returns an `approval_url`, give it to the person. Requests expire after 24 hours, and an agent cannot approve for the person.
+The tools in this skill do not change a live website. If any Plinda tool returns an `approval_url`, give it to the person. Requests expire after 24 hours. An agent can approve for the person only if an admin turned that on for the brand, and only for changes inside Plinda.
 
 ## Report
 

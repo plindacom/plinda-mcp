@@ -1,0 +1,32 @@
+# Checks the manifests, the README's disclosures and that no text adds a server, on our own runner (labels self-hosted, ci-aws).
+#
+# This repository is public and the runner persists: a pull request from a fork never runs here. No secrets, no deploy, and never
+# pull_request_target.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    if: ${{ github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: [self-hosted, ci-aws]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: manifests and texts
+        run: node scripts/check-plugin.mjs

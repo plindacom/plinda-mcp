@@ -5,7 +5,7 @@ description: "Audit how ready a website is for AI answers (GEO/AEO): crawler acc
 
 # SEO and GEO audit
 
-This skill uses the Plinda remote MCP server at https://app.plinda.com/mcp. `check_ai_crawlers` works on any website without signing in. The other tools need sign-in and a tracked brand.
+This skill uses the Plinda connector. `check_ai_crawlers` works on any website without signing in. The other tools need sign-in and a tracked brand.
 
 ## When to use
 
@@ -31,7 +31,7 @@ Some AI crawlers fetch pages to answer people's questions. Others collect conten
 
 - `allow_ai_crawlers_in_robots_txt` and `publish_llms_txt` change the live site. Use them only if the person asks for the change.
 - Both always wait for the person's approval. Give them the `approval_url` from the tool answer.
-- Requests expire after 24 hours. An agent cannot approve for the person.
+- Requests expire after 24 hours. An agent can approve for the person only if an admin turned that on for the brand, and only for changes inside Plinda, so not for these two.
 - Do not say a change is live while its request is pending.
 
 ## Report
